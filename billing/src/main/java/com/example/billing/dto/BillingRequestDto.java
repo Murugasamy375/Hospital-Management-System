@@ -1,0 +1,36 @@
+package com.example.billing.dto;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.UUID;
+
+public class BillingRequestDto {
+    private BigDecimal amount;
+    private String status;
+    private UUID patientId;
+    private LocalDate createdAt;
+	public BigDecimal getAmount() {
+		return amount;
+	}
+	public void setAmount(BigDecimal amount) {
+		this.amount = amount;
+	}
+	public String getStatus() {
+		return status;
+	}
+	public void setStatus(String status) {
+		this.status = status;
+	}
+	public UUID getPatientId() {
+		return patientId;
+	}
+	public void setPatientId(UUID patientId) {
+		this.patientId = patientId;
+	}
+	public LocalDate getCreatedAt() {
+		return createdAt;
+	}
+	public void setCreatedAt(LocalDate createdAt) {
+		this.createdAt = createdAt;
+	}
+}

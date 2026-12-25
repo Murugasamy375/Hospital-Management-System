@@ -1,0 +1,28 @@
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+**/target/
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# IntelliJ
+.idea/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
